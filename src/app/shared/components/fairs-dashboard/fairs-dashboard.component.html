@@ -1,0 +1,18 @@
+<div class="row fairs-layout">
+  <div class="col-md-4">
+    <ul class="list-group fair-list">
+      <li
+        class="list-group-item"
+        [routerLink]="fair.fairId"
+        routerLinkActive="active-fair"
+        *ngFor="let fair of fairsArr; trackBy: trackByUsingId"
+      >
+        {{ fair.fairName }}
+      </li>
+    </ul>
+  </div>
+
+  <div class="col-md-8 fair-details">
+    <router-outlet></router-outlet>
+  </div>
+</div>

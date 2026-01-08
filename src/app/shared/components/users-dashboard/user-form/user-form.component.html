@@ -1,0 +1,38 @@
+<div class="card">
+    <div class="card-body">
+        <form #userFrom="ngForm" (ngSubmit)="addUser()">
+         
+            <div class="form-group">
+                <label for="fullName">fullName</label>
+                <input required ngModel type="text" name="fullName" id="fullName" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input required ngModel type="text" name="email" id="email" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="role">Role</label>
+                  <select name="role" id="role" required ngModel class="form-control">
+                    <option value="User">User</option>
+                    <option value="Admin">Admin</option>
+                    <option value="Manager">Manager</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="imageUrl">imageUrl</label>
+                <input required ngModel type="text" name="imageUrl" id="imageUrl" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="select">Select</label>
+                <select name="isActive" id="select" required ngModel class="form-control">
+                    <option value="isActive">isActive</option>
+                    <option value="InActive">InActive</option>
+                </select>
+            </div>
+          
+            <button *ngIf="!isInEditMode" mat-raised-button color="primary">Add User</button>
+            <button    *ngIf="isInEditMode" mat-raised-button color="primary">Update User</button>
+        </form>
+    </div>
+
+</div>

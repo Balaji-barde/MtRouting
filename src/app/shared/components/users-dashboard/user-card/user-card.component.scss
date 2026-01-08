@@ -1,0 +1,75 @@
+.user-card {
+  width: 320px;
+  padding: 20px 16px;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.25s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* Avatar */
+.avatar-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+
+  img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e0e0e0;
+  }
+}
+
+/* Name */
+.user-name {
+  margin: 6px 0 2px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #212121;
+}
+
+/* Role */
+.user-role {
+  margin: 0;
+  font-size: 14px;
+  color: #757575;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.active {
+  background-color: #e6f4ea;
+  color: #1b5e20;
+}
+
+.inactive {
+  background-color: #fdecea;
+  color: #b71c1c;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+
+  button {
+    min-width: 110px;
+    font-weight: 500;
+  }
+}

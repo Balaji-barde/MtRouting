@@ -1,0 +1,13 @@
+<div class="fair-card">
+  <img
+    class="fair-banner"
+    [src]="fairObj.bannerUrl"
+    alt="Fair banner"
+    loading="lazy"
+  />
+
+  <div class="fair-content">
+    <p [innerHTML]="fairObj.candidateDescription"></p>
+    <p [innerHTML]="fairObj.schoolDescription"></p>
+  </div>
+</div>
